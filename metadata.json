@@ -1,0 +1,6 @@
+{
+  "name": "GoldenFlow Plumbing",
+  "description": "GoldenFlow Plumbing Ltd is a 5.0★ rated professional plumbing company serving Manchester, Bury, and surrounding areas 24/7.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
